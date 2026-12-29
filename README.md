@@ -4,7 +4,8 @@ An analysis of about 109.6 million e-commerce events (October–November 2019) t
 
 **Tools:** Python (Pandas) · PostgreSQL · Power BI
 
-![Cart abandonment dashboard](images/dashboard.png)
+<img width="1202" height="670" alt="Dashboard screenshot" src="https://github.com/user-attachments/assets/5c121f5d-4064-41b5-819c-3ab98aa07731" />
+
 
 ## Summary
 
