@@ -22,7 +22,7 @@ Where are customers dropping off most, and what should the product team fix firs
 
 | | |
 |---|---|
-| Source | REES46 multi-category store event data (Kaggle) |
+| Source | [REES46 multi-category store event data (Kaggle)](https://www.kaggle.com/datasets/mkechinov/ecommerce-behavior-data-from-multi-category-store) |
 | Period | 1 October to 30 November 2019 (UTC) |
 | Raw events | 109,950,743 |
 | Events after cleaning | 109,563,336 |
